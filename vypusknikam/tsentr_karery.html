@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Центр карьеры - ИНФОТЕХ</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f5f5f5;">
+
+    <!-- Header с логотипом -->
+    <header style="background-color: #2c3e50; color: white; padding: 15px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 20px;">
+            <div style="display: flex; align-items: center;">
+                <img src="../images/Logo.png" alt="Логотип университета" style="height: 70px; margin-right: 15px;">
+                <h1 style="margin: 0; font-size: 24px;">ИНФОТЕХ</h1>
+            </div>
+            <div style="display: flex; align-items: center;">
+                <a href="../index.html" style="color: white; text-decoration: none; padding: 8px 16px; border: 1px solid white; border-radius: 4px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='white'; this.style.color='#2c3e50'" onmouseout="this.style.backgroundColor='transparent'; this.style.color='white'">Главная</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+        
+        <!-- Заголовок -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h1 style="margin: 0; color: #2c3e50; text-align: center;">💼 Центр карьеры</h1>
+            <p style="text-align: center; color: #7f8c8d; margin: 10px 0 0 0;">Помощь в трудоустройстве и карьерном развитии выпускников</p>
+        </div>
+
+        <!-- Основные услуги -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">🎯 Основные услуги</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <!-- Услуга 1 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #3498db;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">📝 Подготовка резюме</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Помощь в создании профессионального резюме и сопроводительных писем</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px; font-size: 14px;">
+                        <li>Анализ опыта и навыков</li>
+                        <li>Структурирование информации</li>
+                        <li>Адаптация под вакансии</li>
+                        <li>Проверка грамматики и стиля</li>
+                    </ul>
+                    <button onclick="bookService(1)" style="margin-top: 15px; padding: 8px 16px; background-color: #3498db; color: white; border: none; border-radius: 4px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#2c3e50'" onmouseout="this.style.backgroundColor='#3498db'">Записаться</button>
+                </div>
+
+                <!-- Услуга 2 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #27ae60;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">🎤 Подготовка к собеседованию</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Тренинги и индивидуальные консультации по прохождению собеседований</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px; font-size: 14px;">
+                        <li>Mock-интервью</li>
+                        <li>Типовые вопросы и ответы</li>
+                        <li>Психологическая подготовка</li>
+                        <li>Презентационные навыки</li>
+                    </ul>
+                    <button onclick="bookService(2)" style="margin-top: 15px; padding: 8px 16px; background-color: #27ae60; color: white; border: none; border-radius: 4px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#229954'" onmouseout="this.style.backgroundColor='#27ae60'">Записаться</button>
+                </div>
+
+                <!-- Услуга 3 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #f39c12;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">🔍 Поиск вакансий</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Индивидуальный подбор подходящих вакансий и работодателей</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px; font-size: 14px;">
+                        <li>Анализ рынка труда</li>
+                        <li>Подбор компаний-партнеров</li>
+                        <li>Прямые рекомендации</li>
+                        <li>Мониторинг новых вакансий</li>
+                    </ul>
+                    <button onclick="bookService(3)" style="margin-top: 15px; padding: 8px 16px; background-color: #f39c12; color: white; border: none; border-radius: 4px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#e67e22'" onmouseout="this.style.backgroundColor='#f39c12'">Записаться</button>
+                </div>
+
+                <!-- Услуга 4 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #9b59b6;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">📈 Карьерное планирование</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Разработка индивидуальной стратегии карьерного развития</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px; font-size: 14px;">
+                        <li>Анализ компетенций</li>
+                        <li>Постановка целей</li>
+                        <li>План развития навыков</li>
+                        <li>Менторство и коучинг</li>
+                    </ul>
+                    <button onclick="bookService(4)" style="margin-top: 15px; padding: 8px 16px; background-color: #9b59b6; color: white; border: none; border-radius: 4px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#8e44ad'" onmouseout="this.style.backgroundColor='#9b59b6'">Записаться</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Партнеры-работодатели -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">🏢 Партнеры-работодатели</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <!-- Работодатель 1 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #3498db;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">💻 IT-компании</h4>
+                    <div style="color: #7f8c8d; font-size: 14px; margin-bottom: 15px;">
+                        <strong>Партнеры:</strong> Яндекс, Mail.ru, Сбер, Тинькофф<br>
+                        <strong>Позиции:</strong> Разработчики, аналитики, тестировщики<br>
+                        <strong>Статус:</strong> <span style="color: #27ae60;">Активное сотрудничество</span>
+                    </div>
+                    <div style="font-size: 12px; color: #95a5a6;">
+                        Ежегодно трудоустраиваем 150+ выпускников
+                    </div>
+                </div>
+
+                <!-- Работодатель 2 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #27ae60;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">🏦 Финансовый сектор</h4>
+                    <div style="color: #7f8c8d; font-size: 14px; margin-bottom: 15px;">
+                        <strong>Партнеры:</strong> ВТБ, Альфа-Банк, Райффайзен<br>
+                        <strong>Позиции:</strong> IT-специалисты, аналитики данных<br>
+                        <strong>Статус:</strong> <span style="color: #27ae60;">Активное сотрудничество</span>
+                    </div>
+                    <div style="font-size: 12px; color: #95a5a6;">
+                        Программы стажировок и молодых специалистов
+                    </div>
+                </div>
+
+                <!-- Работодатель 3 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #f39c12;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">🏭 Промышленность</h4>
+                    <div style="color: #7f8c8d; font-size: 14px; margin-bottom: 15px;">
+                        <strong>Партнеры:</strong> Газпром, Роснефть, Ростех<br>
+                        <strong>Позиции:</strong> Системные администраторы, разработчики<br>
+                        <strong>Статус:</strong> <span style="color: #27ae60;">Активное сотрудничество</span>
+                    </div>
+                    <div style="font-size: 12px; color: #95a5a6;">
+                        Высокие зарплаты и социальные гарантии
+                    </div>
+                </div>
+
+                <!-- Работодатель 4 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #9b59b6;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">🏛️ Государственный сектор</h4>
+                    <div style="color: #7f8c8d; font-size: 14px; margin-bottom: 15px;">
+                        <strong>Партнеры:</strong> Минцифры, Роскомнадзор, ФНС<br>
+                        <strong>Позиции:</strong> IT-специалисты, аналитики<br>
+                        <strong>Статус:</strong> <span style="color: #27ae60;">Активное сотрудничество</span>
+                    </div>
+                    <div style="font-size: 12px; color: #95a5a6;">
+                        Стабильность и возможности роста
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Статистика трудоустройства -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">📊 Статистика трудоустройства</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <div style="text-align: center; padding: 20px; background-color: #e8f5e8; border-radius: 8px;">
+                    <div style="font-size: 48px; color: #27ae60; font-weight: bold; margin-bottom: 10px;">95%</div>
+                    <div style="color: #2c3e50; font-weight: bold; margin-bottom: 5px;">Трудоустройство</div>
+                    <div style="color: #7f8c8d; font-size: 14px;">в течение 6 месяцев</div>
+                </div>
+
+                <div style="text-align: center; padding: 20px; background-color: #fff3cd; border-radius: 8px;">
+                    <div style="font-size: 48px; color: #f39c12; font-weight: bold; margin-bottom: 10px;">85%</div>
+                    <div style="color: #2c3e50; font-weight: bold; margin-bottom: 5px;">По специальности</div>
+                    <div style="color: #7f8c8d; font-size: 14px;">работают по профилю</div>
+                </div>
+
+                <div style="text-align: center; padding: 20px; background-color: #f3e5f5; border-radius: 8px;">
+                    <div style="font-size: 48px; color: #9b59b6; font-weight: bold; margin-bottom: 10px;">120k</div>
+                    <div style="color: #2c3e50; font-weight: bold; margin-bottom: 5px;">Средняя зарплата</div>
+                    <div style="color: #7f8c8d; font-size: 14px;">рублей в месяц</div>
+                </div>
+
+                <div style="text-align: center; padding: 20px; background-color: #e0f2f1; border-radius: 8px;">
+                    <div style="font-size: 48px; color: #16a085; font-weight: bold; margin-bottom: 10px;">500+</div>
+                    <div style="color: #2c3e50; font-weight: bold; margin-bottom: 5px;">Партнеров</div>
+                    <div style="color: #7f8c8d; font-size: 14px;">компаний-работодателей</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- События и мероприятия -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">📅 События и мероприятия</h3>
+            
+            <div style="margin-top: 20px;">
+                <div style="display: flex; flex-direction: column; gap: 15px;">
+                    <div style="padding: 15px; background-color: #f8f9fa; border-radius: 6px; border-left: 4px solid #3498db;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">25.01.2025 - Ярмарка вакансий "IT Career Day"</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">
+                            Участие 50+ компаний, презентации, собеседования, мастер-классы
+                        </div>
+                    </div>
+                    <div style="padding: 15px; background-color: #f8f9fa; border-radius: 6px; border-left: 4px solid #27ae60;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">15.02.2025 - Семинар "Как успешно пройти собеседование"</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">
+                            Практические советы, разбор типовых вопросов, психологическая подготовка
+                        </div>
+                    </div>
+                    <div style="padding: 15px; background-color: #f8f9fa; border-radius: 6px; border-left: 4px solid #f39c12;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">10.03.2025 - Встреча с HR-директорами</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">
+                            Прямое общение с работодателями, обсуждение требований, networking
+                        </div>
+                    </div>
+                    <div style="padding: 15px; background-color: #f8f9fa; border-radius: 6px; border-left: 4px solid #9b59b6;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">05.04.2025 - Карьерный коучинг "Планирование карьеры"</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">
+                            Индивидуальные консультации, анализ компетенций, постановка целей
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Успешные истории -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">⭐ Успешные истории</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <!-- История 1 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #3498db;">
+                    <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                        <div style="width: 50px; height: 50px; background-color: #3498db; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 20px; margin-right: 15px;">А</div>
+                        <div>
+                            <div style="font-weight: bold; color: #2c3e50;">Анна Петрова</div>
+                            <div style="color: #7f8c8d; font-size: 14px;">Выпуск 2023, Программная инженерия</div>
+                        </div>
+                    </div>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">"Благодаря Центру карьеры получила работу в Яндекс сразу после выпуска. Помогли подготовить резюме и пройти собеседование."</p>
+                    <div style="color: #27ae60; font-weight: bold; font-size: 14px;">Сейчас: Middle разработчик в Яндексе, 180k руб/мес</div>
+                </div>
+
+                <!-- История 2 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #27ae60;">
+                    <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                        <div style="width: 50px; height: 50px; background-color: #27ae60; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 20px; margin-right: 15px;">М</div>
+                        <div>
+                            <div style="font-weight: bold; color: #2c3e50;">Михаил Сидоров</div>
+                            <div style="color: #7f8c8d; font-size: 14px;">Выпуск 2022, Информационная безопасность</div>
+                        </div>
+                    </div>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">"Центр карьеры помог найти стажировку в Сбере, где я работаю уже 2 года. Отличная поддержка на всех этапах."</p>
+                    <div style="color: #27ae60; font-weight: bold; font-size: 14px;">Сейчас: Специалист по ИБ в Сбере, 150k руб/мес</div>
+                </div>
+
+                <!-- История 3 -->
+                <div style="padding: 20px; background-color: #f8f9fa; border-radius: 8px; border-left: 4px solid #f39c12;">
+                    <div style="display: flex; align-items: center; margin-bottom: 15px;">
+                        <div style="width: 50px; height: 50px; background-color: #f39c12; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-weight: bold; font-size: 20px; margin-right: 15px;">Е</div>
+                        <div>
+                            <div style="font-weight: bold; color: #2c3e50;">Елена Козлова</div>
+                            <div style="color: #7f8c8d; font-size: 14px;">Выпуск 2024, Прикладная информатика</div>
+                        </div>
+                    </div>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">"Очень благодарна за помощь в карьерном планировании. Теперь работаю в международной компании."</p>
+                    <div style="color: #27ae60; font-weight: bold; font-size: 14px;">Сейчас: Data Analyst в EPAM, 200k руб/мес</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Контакты -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+            <h3 style="margin-top: 0; color: #2c3e50;">📞 Контакты</h3>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 15px;">
+                <div>
+                    <h4 style="color: #2c3e50; margin-bottom: 10px;">Центр карьеры</h4>
+                    <div style="color: #7f8c8d; line-height: 1.6;">
+                        <strong>Адрес:</strong> г. Москва, ул. Университетская, д. 1, каб. 601<br>
+                        <strong>Телефон:</strong> +7 (495) 123-45-73<br>
+                        <strong>Email:</strong> career@infotech.ru<br>
+                        <strong>Руководитель:</strong> к.п.н. Морозова Е.С.
+                    </div>
+                </div>
+                <div>
+                    <h4 style="color: #2c3e50; margin-bottom: 10px;">Режим работы</h4>
+                    <div style="color: #7f8c8d; line-height: 1.6;">
+                        <strong>Пн-Пт:</strong> 9:00-18:00<br>
+                        <strong>Сб:</strong> 10:00-16:00<br>
+                        <strong>Вс:</strong> Выходной<br>
+                        <strong>Консультации:</strong> По предварительной записи
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #2c3e50; color: white; text-align: center; padding: 20px 0; margin-top: 40px;">
+        <p style="margin: 0;">© 2025 ИНФОТЕХ. Все права защищены.</p>
+    </footer>
+
+    <script src="../js/tsentr_karery.js"></script>
+
+</body>
+</html>
+
+

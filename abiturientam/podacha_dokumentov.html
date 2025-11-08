@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Подача документов - ИНФОТЕХ</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f5f5f5;">
+
+    <!-- Header с логотипом -->
+    <header style="background-color: #2c3e50; color: white; padding: 15px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 20px;">
+            <div style="display: flex; align-items: center;">
+                <img src="../images/Logo.png" alt="Логотип университета" style="height: 70px; margin-right: 15px;">
+                <h1 style="margin: 0; font-size: 24px;">ИНФОТЕХ</h1>
+            </div>
+            <div style="display: flex; align-items: center;">
+                <a href="../index.html" style="color: white; text-decoration: none; padding: 8px 16px; border: 1px solid white; border-radius: 4px; transition: all 0.3s;" onmouseover="this.style.backgroundColor='white'; this.style.color='#2c3e50'" onmouseout="this.style.backgroundColor='transparent'; this.style.color='white'">Главная</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main style="max-width: 1200px; margin: 0 auto; padding: 20px;">
+        
+        <!-- Заголовок -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h1 style="margin: 0; color: #2c3e50; text-align: center;">📄 Подача документов</h1>
+            <p style="text-align: center; color: #7f8c8d; margin: 10px 0 0 0;">Подача документов для поступления в ИНФОТЕХ</p>
+        </div>
+
+        <!-- Способы подачи документов -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">📋 Способы подачи документов</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <!-- Лично -->
+                <div style="padding: 20px; background-color: #ecf0f1; border-radius: 8px; border-left: 4px solid #3498db;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">🏢 Лично в приёмной комиссии</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Принесите документы лично в приёмную комиссию</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px;">
+                        <li>Адрес: г. Москва, ул. Университетская, д. 1, каб. 101</li>
+                        <li>Часы работы: Пн-Пт 9:00-18:00, Сб 10:00-15:00</li>
+                        <li>Телефон: +7 (495) 123-45-67</li>
+                    </ul>
+                </div>
+
+                <!-- По почте -->
+                <div style="padding: 20px; background-color: #ecf0f1; border-radius: 8px; border-left: 4px solid #27ae60;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">📮 По почте</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Отправьте документы заказным письмом</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px;">
+                        <li>Адрес: 123456, г. Москва, ул. Университетская, д. 1</li>
+                        <li>Получатель: Приёмная комиссия ИНФОТЕХ</li>
+                        <li>Срок доставки: 3-7 дней</li>
+                    </ul>
+                </div>
+
+                <!-- Онлайн -->
+                <div style="padding: 20px; background-color: #ecf0f1; border-radius: 8px; border-left: 4px solid #f39c12;">
+                    <h4 style="margin-top: 0; color: #2c3e50;">💻 Онлайн через личный кабинет</h4>
+                    <p style="color: #7f8c8d; margin-bottom: 15px;">Загрузите документы через электронную систему</p>
+                    <ul style="color: #7f8c8d; margin: 0; padding-left: 20px;">
+                        <li>Регистрация на сайте обязательна</li>
+                        <li>Все документы в формате PDF</li>
+                        <li>Максимальный размер файла: 10 МБ</li>
+                    </ul>
+                    <button onclick="openOnlineForm()" style="margin-top: 15px; padding: 10px 20px; background-color: #f39c12; color: white; border: none; border-radius: 6px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#e67e22'" onmouseout="this.style.backgroundColor='#f39c12'">Подать документы онлайн</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Перечень документов -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">📋 Перечень документов</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <!-- Основные документы -->
+                <div>
+                    <h4 style="color: #2c3e50; margin-bottom: 15px;">Основные документы:</h4>
+                    <ul style="color: #7f8c8d; line-height: 1.8;">
+                        <li><strong>Заявление о приёме</strong> (скачать бланк)</li>
+                        <li><strong>Документ об образовании</strong> (аттестат/диплом)</li>
+                        <li><strong>Результаты ЕГЭ</strong> (или документы о сдаче экзаменов)</li>
+                        <li><strong>Паспорт</strong> (копия всех страниц)</li>
+                        <li><strong>СНИЛС</strong> (копия)</li>
+                        <li><strong>Фотографии</strong> 3x4 см (4 штуки)</li>
+                        <li><strong>Медицинская справка</strong> 086/у</li>
+                    </ul>
+                </div>
+
+                <!-- Дополнительные документы -->
+                <div>
+                    <h4 style="color: #2c3e50; margin-bottom: 15px;">Дополнительные документы:</h4>
+                    <ul style="color: #7f8c8d; line-height: 1.8;">
+                        <li><strong>Портфолио</strong> (для творческих специальностей)</li>
+                        <li><strong>Грамоты и дипломы</strong> (при наличии)</li>
+                        <li><strong>Справка о льготах</strong> (при наличии)</li>
+                        <li><strong>Документы о смене фамилии</strong> (при наличии)</li>
+                        <li><strong>Согласие на обработку данных</strong></li>
+                        <li><strong>Справка о составе семьи</strong> (для иногородних)</li>
+                        <li><strong>Военный билет</strong> (для юношей)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Требования к документам -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">✅ Требования к документам</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px;">
+                
+                <div style="padding: 20px; background-color: #e8f5e8; border-radius: 8px;">
+                    <h4 style="margin-top: 0; color: #27ae60;">📄 Формат документов</h4>
+                    <ul style="margin: 0; padding-left: 20px; color: #7f8c8d;">
+                        <li>Копии должны быть четкими</li>
+                        <li>Все страницы паспорта</li>
+                        <li>Черно-белые копии допускаются</li>
+                        <li>Для онлайн: только PDF формат</li>
+                    </ul>
+                </div>
+
+                <div style="padding: 20px; background-color: #fff3cd; border-radius: 8px;">
+                    <h4 style="margin-top: 0; color: #f39c12;">📸 Фотографии</h4>
+                    <ul style="margin: 0; padding-left: 20px; color: #7f8c8d;">
+                        <li>Размер: 3x4 см</li>
+                        <li>Количество: 4 штуки</li>
+                        <li>Цветные, на белом фоне</li>
+                        <li>Недавние (не старше 6 месяцев)</li>
+                    </ul>
+                </div>
+
+                <div style="padding: 20px; background-color: #f8d7da; border-radius: 8px;">  
+                    <h4 style="margin-top: 0; color: #e74c3c;">⚠️ Важные моменты</h4>
+                    <ul style="margin: 0; padding-left: 20px; color: #7f8c8d;">
+                        <li>Все документы на русском языке</li>
+                        <li>Иностранные документы с переводом</li>
+                        <li>Срок действия справок - не более года</li>
+                        <li>Проверьте правильность написания</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Сроки и этапы -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin-bottom: 20px;">
+            <h3 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">📅 Сроки и этапы</h3>
+            
+            <div style="margin-top: 20px;">
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 15px;">
+                    <div style="padding: 15px; background-color: #ecf0f1; border-radius: 6px; text-align: center;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">20 июня - 10 июля</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">Подача документов</div>
+                    </div>
+                    <div style="padding: 15px; background-color: #ecf0f1; border-radius: 6px; text-align: center;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">15 июля - 25 июля</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">Вступительные испытания</div>
+                    </div>
+                    <div style="padding: 15px; background-color: #ecf0f1; border-radius: 6px; text-align: center;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">1-5 августа</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">Публикация списков</div>
+                    </div>
+                    <div style="padding: 15px; background-color: #ecf0f1; border-radius: 6px; text-align: center;">
+                        <div style="font-weight: bold; color: #2c3e50; margin-bottom: 5px;">10-15 августа</div>
+                        <div style="color: #7f8c8d; font-size: 14px;">Зачисление</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Полезные ссылки -->
+        <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+            <h3 style="margin-top: 0; color: #2c3e50;">🔗 Полезные ссылки</h3>
+            <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 15px;">
+                <a href="priemnaya_komissiya.html" style="padding: 10px 20px; background-color: #3498db; color: white; text-decoration: none; border-radius: 6px; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#2c3e50'" onmouseout="this.style.backgroundColor='#3498db'">📋 Приёмная комиссия</a>
+                <a href="#" style="padding: 10px 20px; background-color: #27ae60; color: white; text-decoration: none; border-radius: 6px; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#229954'" onmouseout="this.style.backgroundColor='#27ae60'">📄 Бланки документов</a>
+                <a href="#" style="padding: 10px 20px; background-color: #f39c12; color: white; text-decoration: none; border-radius: 6px; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#e67e22'" onmouseout="this.style.backgroundColor='#f39c12'">📋 Правила приёма</a>
+                <a href="../kontakty/kontakty_priemnaya.html" style="padding: 10px 20px; background-color: #9b59b6; color: white; text-decoration: none; border-radius: 6px; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#8e44ad'" onmouseout="this.style.backgroundColor='#9b59b6'">📞 Контакты</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #2c3e50; color: white; text-align: center; padding: 20px 0; margin-top: 40px;">
+        <p style="margin: 0;">© 2025 ИНФОТЕХ. Все права защищены.</p>
+    </footer>
+
+    <script src="../js/podacha_dokumentov.js"></script>
+
+</body>
+</html>
+
+

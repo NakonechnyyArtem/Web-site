@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница - ИНФОТЕХ</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: Arial, sans-serif; background-color: #f5f5f5;">
+
+    <!-- Header с логотипом -->
+    <header style="background-color: #2c3e50; color: white; padding: 15px 0; box-shadow: 0 2px 5px rgba(0,0,0,0.1);">
+        <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: 0 20px;">
+            <div style="display: flex; align-items: center;">
+                <img src="images/Logo.png" alt="Логотип университета" style="height: 70px; margin-right: 15px;">
+                <h1 style="margin: 0; font-size: 24px;">ИНФОТЕХ</h1>
+            </div>
+            <div style="display: flex; align-items: center;">
+                <div id="userInfo" style="display: none;">
+                    <span style="margin-right: 15px;">Привет, <span id="headerUserName">Студент</span>!</span>
+                    <button onclick="logout()" style="padding: 8px 16px; background-color: #e74c3c; color: white; border: none; border-radius: 4px; cursor: pointer; transition: all 0.3s;" onmouseover="this.style.backgroundColor='#c0392b'" onmouseout="this.style.backgroundColor='#e74c3c'">Выйти</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основной контент -->
+    <main style="max-width: 1200px; margin: 0 auto; padding: 20px; display: flex; gap: 30px;">
+
+        <!-- Левая колонка - Навигационное меню -->
+        <nav style="width: 300px; background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); height: fit-content;">
+            <h2 style="margin-top: 0; color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px;">Навигация по сайту</h2>
+            
+            <!-- Абитуриентам -->
+            <div style="margin-bottom: 15px;">
+                <h3 style="margin: 0 0 8px 0; color: #34495e; font-size: 16px;">🎓 Абитуриентам</h3>
+                <ul style="margin: 0; padding-left: 20px; list-style-type: none;">
+                    <li style="margin-bottom: 5px;"><a href="abiturientam/priemnaya_komissiya.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">📋 Приёмная комиссия</a></li>
+                    <li style="margin-bottom: 5px;"><a href="abiturientam/podacha_dokumentov.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">📄 Подача документов</a></li>
+                </ul>
+            </div>
+
+            <!-- Студентам -->
+            <div style="margin-bottom: 15px;">
+                <h3 style="margin: 0 0 8px 0; color: #34495e; font-size: 16px;">👨‍🎓 Студентам</h3>
+                <ul style="margin: 0; padding-left: 20px; list-style-type: none;">
+                    <li style="margin-bottom: 5px;"><a href="studentam/raspisanie.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">📅 Расписание</a></li>
+                    <li style="margin-bottom: 5px;">
+                        <a href="#" id="personalCabinetLink" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">
+                            👤 Личный кабинет
+                        </a>
+                        <div id="authStatus" style="font-size: 12px; color: #7f8c8d; margin-top: 2px;">
+                            <!-- Статус авторизации -->
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Преподавателям -->
+            <div style="margin-bottom: 15px;">
+                <h3 style="margin: 0 0 8px 0; color: #34495e; font-size: 16px;">👨‍🏫 Преподавателям</h3>
+                <ul style="margin: 0; padding-left: 20px; list-style-type: none;">
+                    <li style="margin-bottom: 5px;"><a href="prepodavatelyam/nauchnye_proekty.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">🔬 Научные проекты и публикации</a></li>
+                    <li style="margin-bottom: 5px;"><a href="prepodavatelyam/povyshenie_kvalifikatsii.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">📚 Повышение квалификации</a></li>
+                </ul>
+            </div>
+
+            <!-- Международное сотрудничество -->
+            <div style="margin-bottom: 15px;">
+                <h3 style="margin: 0 0 8px 0; color: #34495e; font-size: 16px;">🌍 Международное сотрудничество</h3>
+                <ul style="margin: 0; padding-left: 20px; list-style-type: none;">
+                    <li style="margin-bottom: 5px;"><a href="mezhdunarodnoe_sotrudnichestvo/mezhdunarodnoe_sotrudnichestvo.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">✈️ Обмен и программы для иностранных студентов</a></li>
+                </ul>
+            </div>
+
+            <!-- Выпускникам -->
+            <div style="margin-bottom: 15px;">
+                <h3 style="margin: 0 0 8px 0; color: #34495e; font-size: 16px;">🎓 Выпускникам</h3>
+                <ul style="margin: 0; padding-left: 20px; list-style-type: none;">
+                    <li style="margin-bottom: 5px;"><a href="vypusknikam/tsentr_karery.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">💼 Центр карьеры</a></li>
+                </ul>
+            </div>
+
+            <!-- Контакты -->
+            <div style="margin-bottom: 15px;">
+                <h3 style="margin: 0 0 8px 0; color: #34495e; font-size: 16px;">📞 Контакты</h3>
+                <ul style="margin: 0; padding-left: 20px; list-style-type: none;">
+                    <li style="margin-bottom: 5px;"><a href="kontakty/kontakty_priemnaya.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">📞 Телефон приёмной комиссии</a></li>
+                    <li style="margin-bottom: 5px;"><a href="kontakty/obratnaya_svyaz.html" style="color: #3498db; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='#2c3e50'" onmouseout="this.style.color='#3498db'">💬 Обратная связь</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Правая колонка - Контент -->
+        <div style="flex: 1; display: flex; flex-direction: column; gap: 20px;">
+
+            <!-- Дополнительная информация -->
+            <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                <h2 style="margin-top: 0; color: #2c3e50;">Добро пожаловать в ИНФОТЕХ!</h2>
+                <p style="color: #7f8c8d; line-height: 1.6;">
+                    Мы рады приветствовать вас на официальном сайте нашего университета. Здесь вы найдете всю необходимую информацию для абитуриентов, студентов, преподавателей и выпускников.
+                </p>
+                <p style="color: #7f8c8d; line-height: 1.6;">
+                    Используйте навигационное меню слева для быстрого перехода к нужному разделу.
+                </p>
+                
+                <!-- Блок статуса авторизации -->
+                <div id="authInfo" style="margin-top: 20px; padding: 15px; background-color: #ecf0f1; border-radius: 6px;">
+                    <h4 style="margin: 0 0 10px 0; color: #2c3e50;">Статус авторизации</h4>
+                    <p style="margin: 0; color: #7f8c8d;" id="authStatusText">Загрузка...</p>
+                </div>
+            </div>
+
+            <!-- Блок с новостями: слайдер и картинки -->
+            <div style="background-color: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1);">
+                <h2 style="margin-top: 0; color: #2c3e50; margin-bottom: 20px;">Новости</h2>
+                
+                <div style="display: flex; gap: 20px; align-items: flex-start;">
+                    <!-- Слайдер -->
+                    <div style="flex: 1; position: relative;">
+                        <div id="slider" style="position: relative; width: 100%; height: 400px; overflow: hidden; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+                            <img id="sliderImage" src="images/slider_1.jpeg" alt="Слайдер" style="width: 100%; height: 100%; object-fit: cover; transition: opacity 0.5s ease-in-out;">
+                            <!-- Кнопки навигации слайдера -->
+                            <button id="prevBtn" onclick="changeSlide(-1)" style="position: absolute; top: 50%; left: 10px; transform: translateY(-50%); background-color: rgba(52, 152, 219, 0.7); color: white; border: none; padding: 10px 15px; border-radius: 50%; cursor: pointer; font-size: 18px; transition: background-color 0.3s; z-index: 2;" onmouseover="this.style.backgroundColor='rgba(52, 152, 219, 0.9)'" onmouseout="this.style.backgroundColor='rgba(52, 152, 219, 0.7)'">‹</button>
+                            <button id="nextBtn" onclick="changeSlide(1)" style="position: absolute; top: 50%; right: 10px; transform: translateY(-50%); background-color: rgba(52, 152, 219, 0.7); color: white; border: none; padding: 10px 15px; border-radius: 50%; cursor: pointer; font-size: 18px; transition: background-color 0.3s; z-index: 2;" onmouseover="this.style.backgroundColor='rgba(52, 152, 219, 0.9)'" onmouseout="this.style.backgroundColor='rgba(52, 152, 219, 0.7)'">›</button>
+                        </div>
+                        <!-- Индикаторы слайдера -->
+                        <div style="text-align: center; margin-top: 10px;">
+                            <span class="slider-dot active" onclick="currentSlide(1)" style="height: 12px; width: 12px; margin: 0 5px; background-color: #3498db; border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                            <span class="slider-dot" onclick="currentSlide(2)" style="height: 12px; width: 12px; margin: 0 5px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                            <span class="slider-dot" onclick="currentSlide(3)" style="height: 12px; width: 12px; margin: 0 5px; background-color: #bbb; border-radius: 50%; display: inline-block; cursor: pointer; transition: background-color 0.3s;"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Две картинки справа -->
+                    <div style="display: flex; flex-direction: column; gap: 15px; width: 300px;">
+                        <div style="overflow: hidden; border-radius: 8px; position: relative;">
+                            <img src="images/image_1.jpg" alt="Новость 1" class="news-image" style="width: 100%; height: 190px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer; transition: transform 0.3s ease; display: block;">
+                        </div>
+                        <div style="overflow: hidden; border-radius: 8px; position: relative;">
+                            <img src="images/image_2.jpg" alt="Новость 2" class="news-image" style="width: 100%; height: 190px; object-fit: cover; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); cursor: pointer; transition: transform 0.3s ease; display: block;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer style="background-color: #2c3e50; color: white; text-align: center; padding: 20px 0; margin-top: 40px;">
+        <p style="margin: 0;">© 2025 ИНФОТЕХ. Все права защищены.</p>
+    </footer>
+
+    <!-- Модальное окно входа -->
+    <div id="loginModal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); z-index: 1000;">
+        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background-color: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 20px rgba(0,0,0,0.3); max-width: 400px; width: 90%;">
+            <h2 style="margin-top: 0; color: #2c3e50; text-align: center; margin-bottom: 30px;">Вход в личный кабинет</h2>
+            
+            <form id="loginForm" style="display: flex; flex-direction: column; gap: 20px;">
+                <div>
+                    <label style="display: block; margin-bottom: 5px; color: #34495e; font-weight: bold;">Логин:</label>
+                    <input type="text" id="username" placeholder="Введите логин" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 16px; box-sizing: border-box; transition: border-color 0.3s;" onfocus="this.style.borderColor='#3498db'" onblur="this.style.borderColor='#ddd'" required>
+                </div>
+                
+                <div>
+                    <label style="display: block; margin-bottom: 5px; color: #34495e; font-weight: bold;">Пароль:</label>
+                    <input type="password" id="password" placeholder="Введите пароль" style="width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 6px; font-size: 16px; box-sizing: border-box; transition: border-color 0.3s;" onfocus="this.style.borderColor='#3498db'" onblur="this.style.borderColor='#ddd'" required>
+                </div>
+                
+                <button type="submit" style="width: 100%; padding: 12px; background-color: #3498db; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; transition: background-color 0.3s;" onmouseover="this.style.backgroundColor='#2c3e50'" onmouseout="this.style.backgroundColor='#3498db'">
+                    Войти
+                </button>
+            </form>
+
+            <!-- Сообщение об ошибке -->
+            <div id="errorMessage" style="margin-top: 20px; padding: 10px; background-color: #e74c3c; color: white; border-radius: 4px; display: none; text-align: center;">
+                Неверный логин или пароль!
+            </div>
+
+            <!-- Кнопка закрытия -->
+            <button onclick="closeLoginModal()" style="position: absolute; top: 10px; right: 15px; background: none; border: none; font-size: 24px; cursor: pointer; color: #7f8c8d;">&times;</button>
+
+            <!-- Информация для демонстрации -->
+            <div style="margin-top: 30px; padding: 15px; background-color: #ecf0f1; border-radius: 6px; font-size: 14px; color: #7f8c8d;">
+                <strong>Для демонстрации:</strong><br>
+                Логин: <code>student</code><br>
+                Пароль: <code>password123</code>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подключение JavaScript файлов -->
+    <script src="js/session_manager.js"></script>
+    <script src="js/main_page.js"></script>
+
+</body>
+</html>
